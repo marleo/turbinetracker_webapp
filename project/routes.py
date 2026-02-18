@@ -26,7 +26,7 @@ def index():
         f.save(in_path)
 
         ts = time.strftime("%Y-%m-%d_%H-%M-%S")
-        out_name = f"processed_{ts}_{filename}"
+        out_name = f"{models.active_model_name}_{ts}_{filename}"
         out_path = os.path.join(current_app.config['OUTPUT_FOLDER'], out_name)
 
         try:

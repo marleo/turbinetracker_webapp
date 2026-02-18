@@ -1,0 +1,3 @@
+video: C:\Users\Mario\Videos\ModelTurbine\GlobalView\clockwise_14rpm.mp4
+output: C:\Users\Mario\Videos\ModelTurbine\GlobalPreds
+model: C:\Users\Mario\Documents\YOLO_Training\runs\segment\yolov8n_seg_custom\weights\best.pt

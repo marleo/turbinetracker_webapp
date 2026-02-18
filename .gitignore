@@ -22,6 +22,7 @@ outputs/
 
 # Ignore the actual config file with your private paths
 config.py
+trymog.py
 
 static/uploads/
 static/outputs/
